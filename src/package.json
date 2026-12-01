@@ -42,7 +42,7 @@
   },
   "devDependencies": {
     "@actions/artifact": "^6.3.1",
-    "@playwright/test": "^1.64.1",
+    "@playwright/test": "^1.65.1",
     "@types/jest": "^30.0.0",
     "@types/js-yaml": "^4.0.9",
     "@types/node": "^26.6.6",
